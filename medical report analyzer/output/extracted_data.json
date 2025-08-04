@@ -1,0 +1,19 @@
+{
+  "PERSON": [
+    "John Doe\nAge",
+    "Neha Verma\nHospital"
+  ],
+  "CARDINAL": [
+    "52",
+    "1.8",
+    "160/100",
+    "145"
+  ],
+  "DATE": [
+    "2025-08-03"
+  ],
+  "ORG": [
+    "Apollo Hospital Delhi",
+    "BP"
+  ]
+}
